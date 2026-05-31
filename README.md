@@ -236,6 +236,8 @@ This project was developed as part of a Data Science training program (Weiterbil
 
 ## 📎 Author
 
-Fatmire Kamberi
-Amaia Zorrilla
-Beini Bian
+## 👥 Project Team
+
+- Fatmire Kamberi – Business Analysis & Storytelling
+- Amaya Zorrilla Echarri – Data Engineering & Data Science
+- Beini Bian – Data Analysis & Power BI Dashboards
